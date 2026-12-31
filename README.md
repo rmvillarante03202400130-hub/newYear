@@ -1,4 +1,4 @@
-# 🎆 Pixel New Year Gift
+Pixel New Year Gift
 
 A tiny pixel-art New Year's Eve game: a girl in a party hat opens **12 gifts, January to December**,
 from the smallest to the biggest. Each gift is a memory of that month. The wall clock moves from

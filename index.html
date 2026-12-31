@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Happy New Year 🎆</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- the pixel scene is drawn on this canvas -->
+<canvas id="scene"></canvas>
+
+<!-- top bar: month counter + mute -->
+<div id="hud" class="hidden">
+  <div id="prog" class="pbox">MONTH 0/0</div>
+  <button id="mute" class="pbtn small">♪ ON</button>
+</div>
+
+<!-- little speech/hint box -->
+<div id="hint" class="pbox hidden"></div>
+
+<!-- start screen (tapping START also unlocks the music) -->
+<div id="start" class="screen">
+  <div class="for" id="s-for"></div>
+  <h1>HAPPY<br>NEW YEAR</h1>
+  <div class="tip" id="s-tip"></div>
+  <button class="pbtn red blink" id="go">▶ START</button>
+  <div class="tip">(turn your sound on ♪)</div>
+</div>
+
+<!-- memory card that opens from each gift -->
+<div id="modal" class="screen hidden">
+  <div class="pbox mcard">
+    <div class="mbadge" id="m-badge"></div>
+    <h2 class="mtitle" id="m-title"></h2>
+    <div class="mdate hidden" id="m-date"></div>
+    <div class="mphoto" id="m-photo"></div>
+    <div class="mtext" id="m-text"></div>
+    <div class="msong hidden" id="m-song"></div>
+    <div class="mbtns"><button class="pbtn red" id="m-next">NEXT ▶</button></div>
+  </div>
+</div>
+
+<!-- midnight message -->
+<div id="finale" class="hidden">
+  <div class="pbox">
+    <h2 id="f-title"></h2>
+    <p id="f-text"></p>
+    <div class="mbtns">
+      <button class="pbtn small" id="f-memories">♥ MEMORIES</button>
+      <button class="pbtn small red" id="f-again">↻ AGAIN</button>
+    </div>
+  </div>
+</div>
+
+<!-- config.js must load BEFORE game.js -->
+<script src="config.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
